@@ -1,0 +1,29 @@
+aid: predictionmcp-com
+name: Prediction MCP
+description: 'Prediction MCP is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/predictionmcp-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-16'
+modified: '2026-12-16'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://predictionmcp.com/?ref=apisio
+- type: Documentation
+  url: https://predictionmcp.com/docs
+x-submission-notes: 'OpenAPI: https://predictionmcp.com/openapi.json llms.txt: https://predictionmcp.com/llms.txt
+  MCP server: https://predictionmcp.com/mcp'
+x-submission-probe: 200 https://predictionmcp.com/ | z=404 | docs:200 api:404 openapi.json:200 llms.txt:200  |
+  park= | Prediction Market API &amp; MCP Server for AI Agents | Prediction MCP | apis.io=404 gh=no
